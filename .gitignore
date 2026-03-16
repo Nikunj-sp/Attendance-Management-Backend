@@ -1,0 +1,31 @@
+# dependencies
+node_modules/
+
+# environment variables
+
+# logs
+logs
+*.log
+npm-debug.log*
+
+# uploads
+Uploads/
+
+# build files
+dist/
+build/
+
+# coverage
+coverage/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.idea/
+
+# misc
+tmp/
+temp/
+config.bat
